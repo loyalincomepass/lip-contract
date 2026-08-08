@@ -4,6 +4,10 @@
 
 Please report suspected vulnerabilities privately to `contact@loyalincomepass.com` with the subject `LIP Security Report`.
 
+Official security policy: <https://loyalincomepass.com/security>
+
+Canonical contract verification: <https://loyalincomepass.com/verify>
+
 Include, when possible:
 
 - the affected contract function or project component;

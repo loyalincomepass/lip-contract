@@ -17,9 +17,15 @@ This repository is the public technical-evidence and security record for LIP onl
 - Decimals: `0`
 - Fixed total supply: `3,000,000`
 
-Official website: <https://loyalincomepass.com>
+## Official project sources
 
-TRONSCAN: <https://tronscan.org/token20/TStCX7hkqAobkmYYzh6fQyR3jek2MZnJBj>
+- Website: <https://loyalincomepass.com>
+- Contract verification: <https://loyalincomepass.com/verify>
+- Telegram announcements: <https://t.me/loyalincomepass>
+- X identity record: <https://x.com/LoyalIncomePass>
+- TRONSCAN: <https://tronscan.org/token20/TStCX7hkqAobkmYYzh6fQyR3jek2MZnJBj>
+
+Use the complete contract address when comparing records across these sources. A matching name, symbol, or logo alone does not prove token identity.
 
 ## Contract design
 
