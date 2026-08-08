@@ -2,6 +2,7 @@
   "name": "loyal-income-pass",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "npm@11.5.1",
   "description": "Reproducible source, tests, and public evidence for Loyal Income Pass (LIP)",
   "license": "MIT",
   "scripts": {
@@ -33,6 +34,6 @@
     "ws": "8.21.1"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   }
 }

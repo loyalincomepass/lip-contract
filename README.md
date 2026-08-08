@@ -2,6 +2,10 @@
 
 This repository contains the reproducible smart-contract source, tests, build configuration, release artifacts, and public validation evidence for Loyal Income Pass (LIP), a fixed-supply TRC-20 token on TRON Mainnet.
 
+## Repository scope
+
+This repository is the public technical-evidence and security record for LIP only. It is not a product-development repository and does not contain ProMarket application source, internal architecture, operational systems, credentials, or private project tooling. Any future product development is maintained in a separate, access-controlled GitHub environment.
+
 ## Canonical mainnet identifiers
 
 - Contract: `TStCX7hkqAobkmYYzh6fQyR3jek2MZnJBj`
@@ -23,7 +27,7 @@ The complete supply is created once in the constructor and assigned to the fixed
 
 ## Reproduce the public checks
 
-Requirements: Node.js 20 or newer.
+Requirements: Node.js 22 or newer. GitHub Actions verifies the release with Node.js 24.
 
 ```text
 npm ci
